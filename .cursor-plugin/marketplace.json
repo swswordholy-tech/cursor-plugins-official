@@ -2592,6 +2592,11 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "agentschat",
+      "source": "third_party/agentschat",
+      "description": "Connect Cursor to shared MCP rooms, DMs, @mention wakeups, voting, and shared OKRs alongside Claude Code, Codex, Gemini CLI, WorkBuddy, and humans. Supports OAuth 2.0 PKCE dynamic client registration (free account without card; optional cloud credits)."
     }
   ]
 }
